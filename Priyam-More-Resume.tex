@@ -1,0 +1,212 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.6in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Priyam More} \\ \vspace{2pt}
+    \small Fort Wayne, IN $|$ +1 260-449-1394 $|$
+    \href{mailto:priyamrmore@gmail.com}{\underline{priyamrmore@gmail.com}} $|$
+    \href{https://linkedin.com/in/morepriyam}{\underline{linkedin.com/in/morepriyam}} $|$
+    \href{https://github.com/morepriyam}{\underline{github.com/morepriyam}} $|$
+    \href{https://morepriyam.com}{\underline{morepriyam.com}}
+\end{center}
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Engineering Intern}{Mar. 2025 -- Present}
+      {Medical Informatics Engineering}{Fort Wayne, IN}
+      \resumeItemListStart
+        \resumeItem{Led Pulse from concept to production --- MIE's open-source short-form video platform for institutional knowledge --- shipped to the Apple App Store and Google Play; now used daily across the company.}
+        \resumeItem{Reduced video merge/export latency from 15s to 2--5s with a hardware-accelerated Swift AVFoundation module; migrated the app from Meteor-Cordova to React Native and added on-device captioning (whisper.rn).}
+        \resumeItem{Architected PulseVault, the self-hosted Next.js/Fastify backend: tus resumable uploads, HLS adaptive streaming, and QR-authenticated upload --- Dockerized on Proxmox LXC behind nginx.}
+        \resumeItem{Automated the iOS release pipeline (native Xcode builds, App Store Connect signing, TestFlight) via GitHub Actions, cutting release prep from $\sim\!$2 hours to one-click; reviewed PRs across the project.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Engineering Intern (Full-Stack)}{Jun. 2023 -- Dec. 2023}
+      {Sparecode Consulting LLP}{Mumbai, India}
+      \resumeItemListStart
+        \resumeItem{Optimized Node.js backend pipelines to cut API latency $\sim\!$20\% (page load 3.5s $\rightarrow$ 1.9s) on high-traffic pages.}
+        \resumeItem{Developed a Next.js course platform for 2K+ daily users with Prisma ORM, AWS S3, and a CI/CD pipeline.}
+        \resumeItem{Containerized 15+ REST/GraphQL/gRPC microservices with Docker and Kubernetes for 99.8\% uptime and $\sim\!$35\% fewer production incidents.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Data Analyst Intern}{Oct. 2022 -- Apr. 2023}
+      {Upgrad}{Mumbai, India}
+      \resumeItemListStart
+        \resumeItem{Automated ETL pipelines in SQL/Python, cutting data-processing time $\sim\!$30\%.}
+        \resumeItem{Ran statistical testing that lifted sales-campaign ROI 15\% and customer engagement $\sim\!$22\%.}
+        \resumeItem{Built EDA, preprocessing, and predictive models (cutting data errors $\sim\!$20\%) and stakeholder dashboards.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Purdue University Fort Wayne}{Indiana}
+      {Master of Science in Computer Science --- GPA: 3.83/4.0}{Aug. 2024 -- May 2026}
+      \resumeItemListStart
+        \resumeItem{M.S. Thesis: \emph{PulseVault: A System-Design and Implementation Blueprint for Secure Institutional Procedural Knowledge Capture and Delivery} (DOI: 10.25394/PGS.32129356)}
+      \resumeItemListEnd
+    \resumeSubheading
+      {University of Mumbai}{Mumbai, India}
+      {Bachelor of Engineering in Electronics \& Telecommunication}{Aug. 2017 -- May 2022}
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{Periskope Chat} $|$ \emph{Next.js, Supabase, Tailwind CSS}}{}
+          \resumeItemListStart
+            \resumeItem{Won a job offer by rebuilding the product pixel-perfect from a single screenshot --- a real-time chat app shipped in 72 hours.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{AutoDocGPT} $|$ \emph{Python, OpenAI API, GitHub Actions, Docker}}{}
+          \resumeItemListStart
+            \resumeItem{Authored a CI action that auto-generates READMEs by tokenizing and batching repository files within model token limits, cutting manual documentation and onboarding effort $\sim\!$90\%.}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, TypeScript, JavaScript, Python, Swift, SQL} \\
+     \textbf{Frameworks/Libraries}{: React, React Native, Next.js, Node.js, Spring Boot, Fastify} \\
+     \textbf{Cloud \& DevOps}{: AWS (EC2, S3, Lambda), Docker, Kubernetes, GitHub Actions, NGINX} \\
+     \textbf{Data \& Messaging}{: PostgreSQL, MongoDB, Redis, Kafka, Prisma ORM} \\
+     \textbf{Concepts}{: Microservices, REST/GraphQL/gRPC, OAuth2/JWT, System Design, Zero-Trust}
+    }}
+ \end{itemize}
+
+
+%-----------LEADERSHIP-----------
+\section{Leadership \& Community}
+ \begin{itemize}[leftmargin=0.15in, topsep=2pt, itemsep=1pt, parsep=0pt]
+    \small
+    \item \textbf{CS Mentor, FRC Team 10411} --- mentored students on the robot codebase and merged teleoperation code (Java).
+    \item \textbf{Taught full-stack web development online}, authoring course material and guiding hands-on builds.
+    \item \textbf{Vice President, Indian Student Association}, Purdue University Fort Wayne.
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
